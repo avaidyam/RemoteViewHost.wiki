@@ -1,15 +1,10 @@
-Welcome to the RemoteViewHost wiki!
+# Miscellany:
 
-
+To have your service use `CFPrefsImpersonateApplicationWithIdentifierAndPID(...)` and "become one with the host" (share its prefs) add this to your `Info.plist`:
 ```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
+<key>ViewService</key>
 <dict>
 	<key>WantsMasquerade</key>
 	<true/>
 </dict>
-</plist>
 ```
-=== 
-`_CFPrefsImpersonateApplicationWithIdentifierAndPID`
